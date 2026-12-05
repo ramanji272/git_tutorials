@@ -1,0 +1,7 @@
+git clone repository_url
+git init (It initialises the git/It starts tracking the files)
+git add file_name (It extracts the file current contents for pushing it to github)
+git add . (It extracts all files current content for pushing it to github)
+git commit -m "Commit_message" (It locks all the contents of the files for pushing it to github)
+git remote add origin repository_url (Links the local files to github repository)
+git push -u origin main
